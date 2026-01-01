@@ -1,0 +1,214 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    width: 100%;
+    height: 55px;
+    background-color: white;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+}
+.container-fluid .navbar-brand{
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: 600;
+}
+.container-fluid .navbar-brand span{
+font-size: 13px;
+font-weight: 400;
+margin-left: 6px;
+}
+.collapse .navbar-nav{
+    padding-left: 65%;
+}
+.collapse .navbar-nav .nav-item{
+    margin: 10px;
+}
+.collapse .navbar-nav .nav-item a{
+    font-size: 12px;
+    font-weight: 400;
+    color: rgb(44, 44, 44);
+}
+
+
+/*-------main----*/
+/*------banner----*/
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+.banner{
+    width: 80%;
+    height: 90vh;
+    background: url(/asserts/images/architect.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-left: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.banner h1{
+    font-size: 20px;
+    font-family: sans-serif;
+    color: white;
+    font-weight: 500;
+}
+.banner h1 span{
+    background-color: rgb(24, 24, 24);
+    opacity: .7;
+    padding: 7px;
+    font-weight: 700;
+}
+
+
+/*--------project--*/
+.project{
+    width: 80%;
+    margin-left: 10%;
+}
+.project h3{
+    margin-top: 10px;
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: 400;
+    color: #242424;
+}
+.project-card {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .project-label {
+      position: absolute;
+      background-color: #000;
+      color: #fff;
+      padding: 5px 12px;
+      font-size: 14px;
+    }
+
+
+/*------about------*/
+.about{
+    margin-top: 20px;
+    width: 80%;
+    margin-left: 10%;
+}
+.about h3{
+margin-top: 10px;
+font-size: 15px;
+font-family: sans-serif;
+font-weight: 400;
+color: #242424;
+}
+.about p{
+    font-size: 10px;
+    font-family: sans-serif;
+}
+.about .card{
+    width: 100%;
+    height: 60vh;
+    border: none;
+}
+.about .card img{
+    width: 100%;
+}
+.about .card h3{
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: 500;
+}
+.about .card h4{
+    font-size: 11px;
+    font-family: sans-serif;
+    font-weight: 400;
+    color: rgb(103, 103, 103);
+}
+.about .card button{
+    width: 100%;
+    height: 30px;
+    border: none;
+    outline: none;
+    background-color: #c7c7c7;
+    font-size: 13px;
+    color: black;
+}
+
+/*-------contact-------*/
+.contact{
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 20px;
+}
+.contact h3{
+margin-top: 10px;
+font-size: 15px;
+font-family: sans-serif;
+font-weight: 400;
+color: #242424;
+}
+.contact p{
+    font-size: 14px;
+    font-family: sans-serif;
+    font-weight: 400;
+}
+.contact input{
+    width: 100%;
+    height: 30px;
+    border: 1px solid gray;
+    outline: none;
+    font-size: 12px;
+    font-weight: 500;
+    color: rgb(78, 78, 78);
+    border-radius: 2px;
+    margin-top: 5px;
+}
+.contact button{
+    margin-top: 22px;
+    width: 140px;
+    height: 40px;
+    background-color: black;
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: 400;
+    color: white;
+    transition: .5s all;
+}
+.contact button:hover{
+    background-color: #242424;
+}
+
+/*------map----*/
+.map{
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 30px;
+}
+.map img{
+    width: 100%;
+}
+
+.footer{
+    margin-top: 30px;
+    width: 100%;
+    height: 35px;
+    background-color: black;
+}
+.footer p{
+    text-align: center;
+    font-size: 13px;
+    font-family: sans-serif;
+    font-weight: 500;
+    color: white;
+    line-height: 35px;
+}
